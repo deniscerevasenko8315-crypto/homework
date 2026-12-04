@@ -4,7 +4,7 @@
 //   const disPrice = price - discountPrice;
 //   const taxPrice = disPrice * tax;
 
-//   return disPrice * taxPrice;
+//   return disPrice + taxPrice;
 // }
 // console.log(calculateFinalPrice(100, 10, 0.2));
 
@@ -38,8 +38,8 @@
 // console.log(getTimeOfDay(16));
 
 // Задача 4
-// function findFirstEven(start, even) {
-//   for (let i = start; i <= even; i++) {
+// function findFirstEven(start, end) {
+//   for (let i = start; i <= end; i++) {
 //     if (i % 2 === 0) {
 //       return i;
 //     }
@@ -47,5 +47,5 @@
 //   return "Чётных чисел нет";
 // }
 // let start = +prompt("Введите число");
-// let even = +prompt("Введите последние число");
-// alert(findFirstEven(start, even));
+// let end = +prompt("Введите последние число");
+// alert(findFirstEven(start, end));
