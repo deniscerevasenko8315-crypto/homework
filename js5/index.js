@@ -5,7 +5,7 @@
 //   profession: "student",
 //   course: "1 master degree",
 // };
-// console.log(person);
+// console.log(person.age);
 
 // Задача 2
 // function isEmpty(object) {
@@ -14,8 +14,8 @@
 //   }
 //   return true;
 // }
-// console.log(isEmpty());
-// console.log(isEmpty())
+// console.log(isEmpty({}));
+// console.log(isEmpty({ object }));
 
 // задача 3
 
@@ -27,14 +27,27 @@
 // function cloneAndModify(object, modifications) {
 //   return { ...object, ...modifications };
 // }
-// const text = cloneAndModify(test, mod);
+// const text = cloneAndModify(task, { isCompleted: true });
 // for (let i in text) {
 //   console.log(i, text);
 // }
+
 //  задача 4
 
 function callAllMethods(object) {
   for (let i in object) {
-    if
+    if (typeof object[i] === "function") {
+      object[i]();
+    }
   }
 }
+const myObject = {
+  method1() {
+    console.log("Метод 1 вызван");
+  },
+  method2() {
+    console.log("Метод 2 вызван");
+  },
+  property: "Это не метод",
+};
+callAllMethods(myObject);
