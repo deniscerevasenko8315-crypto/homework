@@ -37,16 +37,16 @@
 //   { name: "John", age: 31, isAdmin: true },
 //   { name: "Jane", age: 20, isAdmin: false },
 // ];
-
-// function getUserAverageAge(users) {
+// const admin = [];
+// function getAllAdmins(users) {
 //   for (let i = 0; i < users.length; i++) {
-//     if (users.isAdmin === true) {
+//     if (users[i].isAdmin === true) {
 //       admin.push(users);
 //     }
 //   }
 //   return admin;
 // }
-// console.log(getUserAverageAge(users));
+// console.log(getAllAdmins(users));
 
 // задача 4
 
@@ -59,12 +59,12 @@ const users = [
 
 const ret = [];
 function first(arr, n) {
-  for (let i = 0; i < n && n < arr.length; i++) {
-    ret.arr[i];
-  }
   if (n === undefined) {
     n = 1;
+    for (let i = 0; i < n; i++) {
+      ret.push(arr[i]);
+    }
   }
   return ret;
 }
-console.log(first(arr, n));
+console.log(first([0, 15, 30]));
